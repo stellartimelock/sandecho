@@ -1,0 +1,11 @@
+<!-- Sand Echo page views. Site id: casino-review
+     The browser must request this URL itself so Cloudflare can see the visitor's
+     country, region, and city. Do not call it from a build script or a server. -->
+<script>
+(function () {
+  var s = "casino-review";
+  var p = (location.pathname || "/").slice(0, 80);
+  var u = "https://app.sandecho.com/c?s=" + encodeURIComponent(s) + "&p=" + encodeURIComponent(p);
+  (new Image()).src = u;
+})();
+</script>
